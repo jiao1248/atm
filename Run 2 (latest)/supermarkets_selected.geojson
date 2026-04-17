@@ -1,0 +1,593 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8238528,
+          1.304843445
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_ORCHARD_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9165196,
+          1.402621965
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_PUNGGOL_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8798725,
+          1.391587041
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_SENGKANG_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7856887,
+          1.436007838
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_WOODLANDS_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7934163,
+          1.430840066
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_WOODLANDS_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.842561,
+          1.292259589
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_ORCHARD_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8528448,
+          1.27737236
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_BUGIS_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8273459,
+          1.319436175
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_BUKITTIMAH_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8309198,
+          1.354669019
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BISHAN_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8847639,
+          1.307827372
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_GEYLANG_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9623893,
+          1.334325154
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BEDOK_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9292677,
+          1.324772079
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BEDOK_4",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8670368,
+          1.332535908
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_MACPHERSON_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8887627,
+          1.336538677
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_HOUGANG_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.705351,
+          1.339315039
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_JURONG_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7473297,
+          1.397128857
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_CHOACHUKANG_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8089348,
+          1.27338253
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_HARBOURFRONT_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.801127,
+          1.27367658
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_PASIRPANJANG_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7431704,
+          1.333200217
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_JURONG_4",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6780964,
+          1.324606651
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_JURONG_5",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8269351,
+          1.286463457
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_TIONGBAHRU_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8430061,
+          1.27624053
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_PASIRRIS_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8194621,
+          1.44822653
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_YISHUN_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7740512,
+          1.432626029
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_WOODLANDS_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7493345,
+          1.348710801
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BUKITBATOK_4",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8564871,
+          1.311393494
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BUGIS_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8354454,
+          1.363215861
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_BISHAN_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7449504,
+          1.385068363
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_CHOACHUKANG_7",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7980217,
+          1.302038029
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_QUEENSTOWN_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7837092,
+          1.336675729
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_UPPERBUKITTIMAH_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7729375,
+          1.379047756
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_CHOACHUKANG_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8009776,
+          1.440538149
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_WOODLANDS_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7695754,
+          1.388240215
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_CHOACHUKANG_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8816988,
+          1.39779874
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_SENGKANG_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7710296,
+          1.384005819
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_CHOACHUKANG_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7540714,
+          1.378297682
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_CHOACHUKANG_4",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9019297,
+          1.329872197
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_GEYLANG_6",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9153761,
+          1.305605703
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_KATONG_6",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8097586,
+          1.295319669
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_QUEENSTOWN_2",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8329799,
+          1.417383367
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_YISHUN_6",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9003717,
+          1.410819263
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_PUNGGOL_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8970311,
+          1.381997031
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_HOUGANG_6",
+        "Contracted": 1
+      }
+    }
+  ]
+}

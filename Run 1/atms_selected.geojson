@@ -1,0 +1,425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8591808,
+          1.2825877
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_MARINABAY_CBD_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7311833,
+          1.3499033
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BUKITBATOK_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8870882,
+          1.3968921
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_SENGKANG_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7836075,
+          1.2945804
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_QUEENSTOWN_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8731009,
+          1.3500967
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_TOAPAYOH_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9041086,
+          1.3921719
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_SENGKANG_SUBURBAN_5",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8472466,
+          1.3326948
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_TOAPAYOH_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.949257,
+          1.3726409
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_PASIRRIS_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7968665,
+          1.3307436
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BUKITTIMAH_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9527675,
+          1.343005
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_TAMPINES_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7429067,
+          1.3471357
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BUKITBATOK_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8171177,
+          1.289456
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_TIONGBAHRU_SUBURBAN_4",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7746555,
+          1.3399203
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BUKITTIMAH_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7642515,
+          1.3805566
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9861696,
+          1.3557522
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_CHANGI_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9096242,
+          1.3325154
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BEDOK_SUBURBAN_5",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6971856,
+          1.3375682
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_JURONGWEST_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8866847,
+          1.3738232
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_HOUGANG_SUBURBAN_11",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.938279,
+          1.3321167
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BEDOK_SUBURBAN_7",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8447905,
+          1.3578985
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BISHAN_SUBURBAN_6",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8217896,
+          1.2651194
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_TIONGBAHRU_SUBURBAN_8",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.764283,
+          1.3619787
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BUKITBATOK_SUBURBAN_7",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7434761,
+          1.3918813
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_CHOACHUKANG_SUBURBAN_2",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9349192,
+          1.3197881
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_BEDOK_SUBURBAN_10",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7668451,
+          1.3155874
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_CLEMENTI_SUBURBAN_11",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8341339,
+          1.4296429
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_YISHUN_SUBURBAN_3",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.839401,
+          1.3795883
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_ANGMOKIO_SUBURBAN_9",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7929061,
+          1.3073761
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_QUEENSTOWN_SUBURBAN_10",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9083808,
+          1.4048136
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_PUNGGOL_SUBURBAN_6",
+        "OPEX": 30000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.843739,
+          1.281556
+        ]
+      },
+      "properties": {
+        "ATM_ID": "ATM_CHINATOWN_CBD_6",
+        "OPEX": 30000
+      }
+    }
+  ]
+}

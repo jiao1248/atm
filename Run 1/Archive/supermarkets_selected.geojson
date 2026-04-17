@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8054876,
+          1.446804132
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_WOODLANDS_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7856887,
+          1.436007838
+        ]
+      },
+      "properties": {
+        "Supermarket": "COLDSTORAGE_WOODLANDS_1",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.801127,
+          1.27367658
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_PASIRPANJANG_3",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6780964,
+          1.324606651
+        ]
+      },
+      "properties": {
+        "Supermarket": "NTUC_JURONG_5",
+        "Contracted": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7735157,
+          1.431505269
+        ]
+      },
+      "properties": {
+        "Supermarket": "SHENGSIONG_WOODLANDS_4",
+        "Contracted": 1
+      }
+    }
+  ]
+}

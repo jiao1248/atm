@@ -1,0 +1,2931 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8270194,
+            1.286193393
+          ],
+          [
+            103.8171177,
+            1.289456
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tiong Bahru",
+        "Facility": "ATM_TIONGBAHRU_SUBURBAN_4",
+        "Type": "ATM",
+        "Distance_m": 1463
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7674183,
+            1.362344869
+          ],
+          [
+            103.764283,
+            1.3619787
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Hillview",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 389
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7695984,
+            1.387772131
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Segar",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1393
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8438256,
+            1.320440791
+          ],
+          [
+            103.8472466,
+            1.3326948
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Novena",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1736
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9059619,
+            1.399281985
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Cove",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 881
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7443409,
+            1.385361693
+          ],
+          [
+            103.7434761,
+            1.3918813
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Choa Chu Kang",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 817
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7490555,
+            1.378602766
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Keat Hong",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1907
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.832936,
+            1.363308098
+          ],
+          [
+            103.8447905,
+            1.3578985
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bright Hill",
+        "Facility": "ATM_BISHAN_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1917
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7874575,
+            1.299759879
+          ],
+          [
+            103.7836075,
+            1.2945804
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "One-North",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1001
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8975372,
+            1.383885442
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Ranggung",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1648
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8214431,
+            1.26547264
+          ],
+          [
+            103.8217896,
+            1.2651194
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Harbourfront",
+        "Facility": "ATM_TIONGBAHRU_SUBURBAN_8",
+        "Type": "ATM",
+        "Distance_m": 78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8058843,
+            1.294860933
+          ],
+          [
+            103.8171177,
+            1.289456
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Queenstown",
+        "Facility": "ATM_TIONGBAHRU_SUBURBAN_4",
+        "Type": "ATM",
+        "Distance_m": 1848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8364695,
+            1.385061947
+          ],
+          [
+            103.839401,
+            1.3795883
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Lentor",
+        "Facility": "ATM_ANGMOKIO_SUBURBAN_9",
+        "Type": "ATM",
+        "Distance_m": 931
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9084597,
+            1.334967302
+          ],
+          [
+            103.9096242,
+            1.3325154
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kaki Bukit",
+        "Facility": "ATM_BEDOK_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 401
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7645033,
+            1.386703025
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Jelapang",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 708
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9066508,
+            1.41684852
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Punggol Point",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1523
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7537122,
+            1.376684679
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Teck Whye",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1601
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8449473,
+            1.381756046
+          ],
+          [
+            103.839401,
+            1.3795883
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Yio Chu Kang",
+        "Facility": "ATM_ANGMOKIO_SUBURBAN_9",
+        "Type": "ATM",
+        "Distance_m": 857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9127274,
+            1.402286677
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Oasis",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 763
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8168167,
+            1.289562726
+          ],
+          [
+            103.8171177,
+            1.289456
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Redhill",
+        "Facility": "ATM_TIONGBAHRU_SUBURBAN_4",
+        "Type": "ATM",
+        "Distance_m": 45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9003138,
+            1.411870458
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Nibong",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1678
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7474051,
+            1.397535018
+          ],
+          [
+            103.7434761,
+            1.3918813
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Yew Tee",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1062
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8931216,
+            1.382877858
+          ],
+          [
+            103.8866847,
+            1.3738232
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Buangkok",
+        "Facility": "ATM_HOUGANG_SUBURBAN_11",
+        "Type": "ATM",
+        "Distance_m": 1718
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7757943,
+            1.341223176
+          ],
+          [
+            103.7746555,
+            1.3399203
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Beauty World",
+        "Facility": "ATM_BUKITTIMAH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 271
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8985585,
+            1.408452426
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Sumang",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1495
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8893048,
+            1.397170196
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Farmway",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 277
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8681,
+            1.2783
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Gardens By The Bay",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 1467
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7818105,
+            1.282542157
+          ],
+          [
+            103.7836075,
+            1.2945804
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Haw Par Villa",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8628598,
+            1.271336711
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Marina South Pier",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 1654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7209493,
+            1.344259249
+          ],
+          [
+            103.7311833,
+            1.3499033
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Lakeside",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1763
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.849933,
+            1.369347304
+          ],
+          [
+            103.8447905,
+            1.3578985
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Ang Mo Kio",
+        "Facility": "ATM_BISHAN_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1838
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8297118,
+            1.4431367
+          ],
+          [
+            103.8341339,
+            1.4296429
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Canberra",
+        "Facility": "ATM_YISHUN_SUBURBAN_3",
+        "Type": "ATM",
+        "Distance_m": 1984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8368239,
+            1.372086639
+          ],
+          [
+            103.839401,
+            1.3795883
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Mayflower",
+        "Facility": "ATM_ANGMOKIO_SUBURBAN_9",
+        "Type": "ATM",
+        "Distance_m": 1116
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8937972,
+            1.396277631
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Cheng Lim",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7652989,
+            1.314954492
+          ],
+          [
+            103.7668451,
+            1.3155874
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Clementi",
+        "Facility": "ATM_CLEMENTI_SUBURBAN_11",
+        "Type": "ATM",
+        "Distance_m": 242
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8467978,
+            1.340471684
+          ],
+          [
+            103.8472466,
+            1.3326948
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Braddell",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 910
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9463465,
+            1.327187135
+          ],
+          [
+            103.938279,
+            1.3321167
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tanah Merah",
+        "Facility": "ATM_BEDOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 1443
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8858441,
+            1.389347953
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tongkang",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 973
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9492681,
+            1.372983774
+          ],
+          [
+            103.949257,
+            1.3726409
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Pasir Ris",
+        "Facility": "ATM_PASIRRIS_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9615482,
+            1.334549778
+          ],
+          [
+            103.9527675,
+            1.343005
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Expo",
+        "Facility": "ATM_TAMPINES_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1912
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8483028,
+            1.282289536
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Telok Ayer",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 589
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8545978,
+            1.276427355
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Marina Bay",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 1191
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7452918,
+            1.380298287
+          ],
+          [
+            103.7434761,
+            1.3918813
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "South View",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1483
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8756352,
+            1.397318155
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Thanggam",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1322
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8514617,
+            1.284125611
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Raffles Place",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 1029
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8590798,
+            1.281873788
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bayfront",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 90
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7630136,
+            1.377909898
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bukit Panjang",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 430
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8528404,
+            1.27944619
+          ],
+          [
+            103.8591808,
+            1.2825877
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Downtown",
+        "Facility": "ATM_MARINABAY_CBD_1",
+        "Type": "ATM",
+        "Distance_m": 1053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7961918,
+            1.31183479
+          ],
+          [
+            103.7929061,
+            1.3073761
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Holland Village",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 859
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8439,
+            1.2803
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Maxwell",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 157
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7580341,
+            1.378618844
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Phoenix",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 906
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9129494,
+            1.321038249
+          ],
+          [
+            103.9096242,
+            1.3325154
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kembangan",
+        "Facility": "ATM_BEDOK_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1639
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7518935,
+            1.358761857
+          ],
+          [
+            103.764283,
+            1.3619787
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bukit Gombak",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 1734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8475018,
+            1.332628987
+          ],
+          [
+            103.8472466,
+            1.3326948
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Toa Payoh",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9614718,
+            1.341737484
+          ],
+          [
+            103.9527675,
+            1.343005
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Upper Changi",
+        "Facility": "ATM_TAMPINES_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9021563,
+            1.415901719
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Samudera",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1919
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7690992,
+            1.354517608
+          ],
+          [
+            103.764283,
+            1.3619787
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Hume",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 1361
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8391265,
+            1.281404978
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Outram Park",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 530
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9125809,
+            1.393909226
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Coral Edge",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7646944,
+            1.369369831
+          ],
+          [
+            103.764283,
+            1.3619787
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Cashew",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 863
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9546345,
+            1.356191483
+          ],
+          [
+            103.9527675,
+            1.343005
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tampines East",
+        "Facility": "ATM_TAMPINES_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.938437,
+            1.345515305
+          ],
+          [
+            103.938279,
+            1.3321167
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tampines West",
+        "Facility": "ATM_BEDOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 1499
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8508,
+            1.2775
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Shenton Way",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 1234
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9004925,
+            1.394493046
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Compassvale",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 659
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8735748,
+            1.349707875
+          ],
+          [
+            103.8731009,
+            1.3500967
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Serangoon",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7422865,
+            1.33315262
+          ],
+          [
+            103.7429067,
+            1.3471357
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Jurong East",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1615
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.835005,
+            1.429443081
+          ],
+          [
+            103.8341339,
+            1.4296429
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Yishun",
+        "Facility": "ATM_YISHUN_SUBURBAN_3",
+        "Type": "ATM",
+        "Distance_m": 119
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7786378,
+            1.311405293
+          ],
+          [
+            103.7668451,
+            1.3155874
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Dover",
+        "Facility": "ATM_CLEMENTI_SUBURBAN_11",
+        "Type": "ATM",
+        "Distance_m": 1775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9089502,
+            1.396912053
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Meridian",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 937
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8763086,
+            1.391885888
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Fernvale",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1753
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8800296,
+            1.392079839
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Layar",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9322346,
+            1.33660783
+          ],
+          [
+            103.938279,
+            1.3321167
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bedok Reservoir",
+        "Facility": "ATM_BEDOK_SUBURBAN_7",
+        "Type": "ATM",
+        "Distance_m": 1169
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.848144,
+            1.350838988
+          ],
+          [
+            103.8447905,
+            1.3578985
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bishan",
+        "Facility": "ATM_BISHAN_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9883647,
+            1.357314545
+          ],
+          [
+            103.9861696,
+            1.3557522
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Changi Airport",
+        "Facility": "ATM_CHANGI_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 417
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9020726,
+            1.404546728
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Punggol",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 732
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8434268,
+            1.284359578
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Chinatown",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 345
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8329799,
+            1.41738337
+          ],
+          [
+            103.8341339,
+            1.4296429
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Khatib",
+        "Facility": "ATM_YISHUN_SUBURBAN_3",
+        "Type": "ATM",
+        "Distance_m": 1484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8395298,
+            1.337674508
+          ],
+          [
+            103.8472466,
+            1.3326948
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Caldecott",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1409
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7712702,
+            1.376142883
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Pending",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1269
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7623672,
+            1.382692296
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Senja",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 446
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9289,
+            1.3097
+          ],
+          [
+            103.9349192,
+            1.3197881
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Siglap",
+        "Facility": "ATM_BEDOK_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 1785
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8954847,
+            1.391694626
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Sengkang",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1013
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8923805,
+            1.371292292
+          ],
+          [
+            103.8866847,
+            1.3738232
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Hougang",
+        "Facility": "ATM_HOUGANG_SUBURBAN_11",
+        "Type": "ATM",
+        "Distance_m": 914
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7325967,
+            1.342352821
+          ],
+          [
+            103.7311833,
+            1.3499033
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Chinese Garden",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7972463,
+            1.330786387
+          ],
+          [
+            103.7968665,
+            1.3307436
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Sixth Avenue",
+        "Facility": "ATM_BUKITTIMAH_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 47
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9451487,
+            1.353301356
+          ],
+          [
+            103.9527675,
+            1.343005
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tampines",
+        "Facility": "ATM_TAMPINES_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1986
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7844275,
+            1.293496062
+          ],
+          [
+            103.7836075,
+            1.2945804
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kent Ridge",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 211
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9533717,
+            1.343202895
+          ],
+          [
+            103.9527675,
+            1.343005
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Simei",
+        "Facility": "ATM_TAMPINES_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7495668,
+            1.349034109
+          ],
+          [
+            103.7429067,
+            1.3471357
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bukit Batok",
+        "Facility": "ATM_BUKITBATOK_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 951
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9164867,
+            1.399584853
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kadaloor",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1480
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8443283,
+            1.292478928
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Fort Canning",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 1273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8641519,
+            1.351612171
+          ],
+          [
+            103.8731009,
+            1.3500967
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Lorong Chuan",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1163
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7060646,
+            1.338604055
+          ],
+          [
+            103.6971856,
+            1.3375682
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Boon Lay",
+        "Facility": "ATM_JURONGWEST_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.6973215,
+            1.337586882
+          ],
+          [
+            103.6971856,
+            1.3375682
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Pioneer",
+        "Facility": "ATM_JURONGWEST_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8708183,
+            1.339190046
+          ],
+          [
+            103.8731009,
+            1.3500967
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Woodleigh",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1460
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8992525,
+            1.329956826
+          ],
+          [
+            103.9096242,
+            1.3325154
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Ubi",
+        "Facility": "ATM_BEDOK_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1437
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9065776,
+            1.412770894
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Teck Lee",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1081
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.766669,
+            1.377750334
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Petir",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 579
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7901915,
+            1.307183467
+          ],
+          [
+            103.7929061,
+            1.3073761
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Buona Vista",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 323
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7983045,
+            1.302438735
+          ],
+          [
+            103.7929061,
+            1.3073761
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Commonwealth",
+        "Facility": "ATM_QUEENSTOWN_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 1147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8394231,
+            1.348707263
+          ],
+          [
+            103.8447905,
+            1.3578985
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Marymount",
+        "Facility": "ATM_BISHAN_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1614
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8972097,
+            1.405088585
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Soo Teck",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1274
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7838067,
+            1.335665121
+          ],
+          [
+            103.7746555,
+            1.3399203
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "King Albert Park",
+        "Facility": "ATM_BUKITTIMAH_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1489
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9086035,
+            1.405234836
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Damai",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 71
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9179783,
+            1.334742117
+          ],
+          [
+            103.9096242,
+            1.3325154
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bedok North",
+        "Facility": "ATM_BEDOK_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1176
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8812562,
+            1.398212828
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kupang",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 795
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9048316,
+            1.409612685
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Sam Kee",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 926
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.902174,
+            1.383978902
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kangkar",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1121
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9059736,
+            1.391468497
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Rumbia",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 285
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7726491,
+            1.380017897
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bangkit",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 994
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8329382,
+            1.354411853
+          ],
+          [
+            103.8447905,
+            1.3578985
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Upper Thomson",
+        "Facility": "ATM_BISHAN_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1705
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9161661,
+            1.394524496
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Riviera",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 1602
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9299845,
+            1.323979969
+          ],
+          [
+            103.9349192,
+            1.3197881
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bedok",
+        "Facility": "ATM_BEDOK_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 1013
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9436,
+            1.3147
+          ],
+          [
+            103.9349192,
+            1.3197881
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bayshore",
+        "Facility": "ATM_BEDOK_SUBURBAN_10",
+        "Type": "ATM",
+        "Distance_m": 1529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7708086,
+            1.384520796
+          ],
+          [
+            103.7642515,
+            1.3805566
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Fajar",
+        "Facility": "ATM_CHOACHUKANG_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8458642,
+            1.276521247
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Tanjong Pagar",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 793
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8797589,
+            1.342828338
+          ],
+          [
+            103.8731009,
+            1.3500967
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bartley",
+        "Facility": "ATM_TOAPAYOH_SUBURBAN_1",
+        "Type": "ATM",
+        "Distance_m": 1545
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9054391,
+            1.388092704
+          ],
+          [
+            103.9041086,
+            1.3921719
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Bakau",
+        "Facility": "ATM_SENGKANG_SUBURBAN_5",
+        "Type": "ATM",
+        "Distance_m": 599
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8850649,
+            1.360179171
+          ],
+          [
+            103.8866847,
+            1.3738232
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kovan",
+        "Facility": "ATM_HOUGANG_SUBURBAN_11",
+        "Type": "ATM",
+        "Distance_m": 1689
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8905394,
+            1.386723922
+          ],
+          [
+            103.8870882,
+            1.3968921
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Renjong",
+        "Facility": "ATM_SENGKANG_SUBURBAN_2",
+        "Type": "ATM",
+        "Distance_m": 1508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.9111,
+            1.4153
+          ],
+          [
+            103.9083808,
+            1.4048136
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Punggol Coast",
+        "Facility": "ATM_PUNGGOL_SUBURBAN_6",
+        "Type": "ATM",
+        "Distance_m": 1462
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8465552,
+            1.288386024
+          ],
+          [
+            103.843739,
+            1.281556
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Clarke Quay",
+        "Facility": "ATM_CHINATOWN_CBD_6",
+        "Type": "ATM",
+        "Distance_m": 1069
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8097486,
+            1.270753211
+          ],
+          [
+            103.801127,
+            1.27367658
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Telok Blangah",
+        "Facility": "NTUC_PASIRPANJANG_3",
+        "Type": "Supermarket",
+        "Distance_m": 1283
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7621654,
+            1.425177699
+          ],
+          [
+            103.7735157,
+            1.431505269
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Kranji",
+        "Facility": "SHENGSIONG_WOODLANDS_4",
+        "Type": "Supermarket",
+        "Distance_m": 1963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7938509,
+            1.427259979
+          ],
+          [
+            103.7856887,
+            1.436007838
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Woodlands South",
+        "Facility": "COLDSTORAGE_WOODLANDS_1",
+        "Type": "Supermarket",
+        "Distance_m": 1876
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.6783751,
+            1.327717173
+          ],
+          [
+            103.6780964,
+            1.324606651
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Joo Koon",
+        "Facility": "NTUC_JURONG_5",
+        "Type": "Supermarket",
+        "Distance_m": 375
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8029396,
+            1.272332732
+          ],
+          [
+            103.801127,
+            1.27367658
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Labrador Park",
+        "Facility": "NTUC_PASIRPANJANG_3",
+        "Type": "Supermarket",
+        "Distance_m": 350
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7856927,
+            1.4482925
+          ],
+          [
+            103.7856887,
+            1.436007838
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Woodlands North",
+        "Facility": "COLDSTORAGE_WOODLANDS_1",
+        "Type": "Supermarket",
+        "Distance_m": 1359
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7864851,
+            1.436875128
+          ],
+          [
+            103.7856887,
+            1.436007838
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Woodlands",
+        "Facility": "COLDSTORAGE_WOODLANDS_1",
+        "Type": "Supermarket",
+        "Distance_m": 185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7913503,
+            1.276213523
+          ],
+          [
+            103.801127,
+            1.27367658
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Pasir Panjang",
+        "Facility": "NTUC_PASIRPANJANG_3",
+        "Type": "Supermarket",
+        "Distance_m": 1369
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8200461,
+            1.449050821
+          ],
+          [
+            103.8054876,
+            1.446804132
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Sembawang",
+        "Facility": "SHENGSIONG_WOODLANDS_1",
+        "Type": "Supermarket",
+        "Distance_m": 1869
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.7740715,
+            1.432514421
+          ],
+          [
+            103.7735157,
+            1.431505269
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Marsiling",
+        "Facility": "SHENGSIONG_WOODLANDS_4",
+        "Type": "Supermarket",
+        "Distance_m": 173
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.800988,
+            1.440585001
+          ],
+          [
+            103.8054876,
+            1.446804132
+          ]
+        ]
+      },
+      "properties": {
+        "Station": "Admiralty",
+        "Facility": "SHENGSIONG_WOODLANDS_1",
+        "Type": "Supermarket",
+        "Distance_m": 1188
+      }
+    }
+  ]
+}
